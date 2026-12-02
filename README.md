@@ -35,6 +35,10 @@ GROUNDWORK (the harness)                    FLOWPRINT (the application)
   `path:page` citations, OCR queue.
 - `kn`: CLI for `mcp`, `install`, `doctor`, `status`, `docs`, `refresh`.
 - `scripts/install.sh`: venv + MCP + `docs.json` + `kn.env`.
+- `scripts/selftest.sh`: fresh-clone proof (install → Postgres → index → search → tests).
+- Code graph via **Graphify** (public); memory via Graphicle or the `memory/`
+  Markdown fallback; facts optional.
+- `REPRODUCIBILITY.md`: what works on a bare machine, what is still optional.
 - Contract tests, sample KB, sample repo.
 
 **Flowprint**
