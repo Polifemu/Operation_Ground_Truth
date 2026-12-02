@@ -30,7 +30,7 @@ GROUNDWORK (the harness)                    FLOWPRINT (the application)
 
 **Groundwork**
 
-- `kn_mcp.py`: 23 MCP tools; code graph, memory, documents, facts, meta tools.
+- `kn_mcp.py`: 19 core MCP tools (+4 optional code-graph extras); code graph, memory, documents, facts, meta tools.
 - `docs_index.py`: PDF/Office/Markdown/TeX ingestion, Postgres + pgvector,
   `path:page` citations, OCR queue.
 - `kn`: CLI for `mcp`, `install`, `doctor`, `status`, `docs`, `refresh`.
