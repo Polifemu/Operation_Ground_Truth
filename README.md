@@ -34,6 +34,7 @@ GROUNDWORK (the harness)                    FLOWPRINT (the application)
 - `docs_index.py`: PDF/Office/Markdown/TeX ingestion, Postgres + pgvector,
   `path:page` citations, OCR queue.
 - `kn`: CLI for `mcp`, `install`, `doctor`, `status`, `docs`, `refresh`.
+- `scripts/bootstrap.sh`: one command for venv + Graphify + Postgres + facts + sample KB + sample code graph.
 - `scripts/install.sh`: venv + MCP + `docs.json` + `kn.env`.
 - `scripts/selftest.sh`: fresh-clone proof (install → Postgres → index → search → tests).
 - Code graph via **Graphify** (public); memory via Graphicle or the `memory/`
